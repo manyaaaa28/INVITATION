@@ -86,13 +86,14 @@ const HEARTS = [
   { x: '52%', d: 0.55, s: 10, drift: -4 },
 ];
 
-export default function Envelope({ onOpened, reduced }) {
+export default function Envelope({ onOpened, onOpenStart, reduced }) {
   const [phase, setPhase] = useState('closed');
   const timers = useRef([]);
   const at = (p) => ORDER.indexOf(phase) >= ORDER.indexOf(p);
 
   const open = () => {
     if (phase !== 'closed') return;
+    onOpenStart?.();
     (reduced ? TIMELINE_REDUCED : TIMELINE).forEach(([p, t]) => {
       timers.current.push(setTimeout(() => setPhase(p), t));
     });

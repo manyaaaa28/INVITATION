@@ -71,3 +71,18 @@ export const CLOSING = {
   withLove: 'With love,',
   from: 'GDG 2026–27',
 };
+
+/**
+ * Background music (optional). It starts softly when the envelope is tapped,
+ * and a little spinning record in the corner lets visitors pause it.
+ * Put an audio file you have the rights to use in /public/music and set src, e.g.
+ *   src: '/music/night-changes.mp3'
+ * Leave src empty to turn music off entirely.
+ */
+export const MUSIC = {
+  src: '',
+  title: 'Night Changes',
+  artist: 'One Direction',
+  volume: 0.45, // 0–1
+  startAt: 0, // seconds into the song to begin from
+};

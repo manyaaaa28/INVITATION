@@ -2,11 +2,13 @@ import { useCallback, useEffect, useState } from 'react';
 import { AnimatePresence, MotionConfig, useReducedMotion } from 'framer-motion';
 import Envelope from './components/Envelope.jsx';
 import Scrapbook from './components/Scrapbook.jsx';
+import { MusicToggle, useMusic } from './components/Music.jsx';
 
 export default function App() {
   const reduced = useReducedMotion();
   const [opened, setOpened] = useState(false);
   const [round, setRound] = useState(0);
+  const music = useMusic();
 
   // keep the page still while the envelope is on the table
   useEffect(() => {
@@ -32,9 +34,10 @@ export default function App() {
   return (
     <MotionConfig reducedMotion="user">
       <AnimatePresence>
-        {!opened && <Envelope key={`env-${round}`} onOpened={handleOpened} reduced={!!reduced} />}
+        {!opened && <Envelope key={`env-${round}`} onOpened={handleOpened} onOpenStart={music.start} reduced={!!reduced} />}
       </AnimatePresence>
       {opened && <Scrapbook key={`book-${round}`} onReplay={replay} reduced={!!reduced} />}
+      <MusicToggle music={music} reduced={!!reduced} />
     </MotionConfig>
   );
 }

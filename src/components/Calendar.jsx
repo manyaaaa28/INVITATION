@@ -143,11 +143,13 @@ export default function Calendar({ reduced, parts = 'all' }) {
                 viewport={{ once: true, amount: 0.6 }}
                 transition={{ duration: 0.8, delay: 2.2 }}
               >
-                It's a date!
+                mark your
+                <br />
+                calendars
               </motion.span>
             )}
           </div>
-          {!noteInGrid && <p className="calendar__note calendar__note--below hand">It's a date! ↑</p>}
+          {!noteInGrid && <p className="calendar__note calendar__note--below hand">mark your calendars ↑</p>}
         </div>
       </div>
   );
