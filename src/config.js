@@ -80,7 +80,7 @@ export const CLOSING = {
  * Leave src empty to turn music off entirely.
  */
 export const MUSIC = {
-  src: '',
+  src: '/music/night-changes.mp3',
   title: 'Night Changes',
   artist: 'One Direction',
   volume: 0.45, // 0–1
