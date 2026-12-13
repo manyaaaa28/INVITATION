@@ -54,7 +54,7 @@ export const PHOTOS = [
 export const PHOTOS_CAPTION = 'The people who made it feel like home.';
 
 export const LETTER = {
-  greeting: 'To our dearest seniors,',
+  greeting: 'To our dearest GDG seniors,',
   paragraphs: [
     "From the very first event to the countless little moments in between, you've given us memories, lessons and a community that feels a little more like home.",
     'Thank you for leading the way, believing in us and making this journey so special.',

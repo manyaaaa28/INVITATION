@@ -286,11 +286,19 @@ button {
   top: 70%;
   text-align: center;
   font-family: var(--script);
-  font-size: 7.4cqw;
+  font-size: 6.8cqw;
   line-height: 1.2;
   color: var(--cherry);
   transform: rotate(-2.5deg);
   z-index: 1;
+}
+.env-address__gdg {
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 500;
+  font-size: 0.72em;
+  letter-spacing: 0.08em;
+  margin: 0 0.12em;
 }
 .env-from {
   position: absolute;

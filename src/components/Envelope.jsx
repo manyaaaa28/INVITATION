@@ -162,7 +162,7 @@ export default function Envelope({ onOpened, reduced }) {
           className={`envelope ${phase === 'closed' ? 'is-closed' : ''}`}
           role="button"
           tabIndex={0}
-          aria-label="Tap to open the envelope addressed to our dearest seniors"
+          aria-label="Tap to open the envelope addressed to our dearest GDG seniors"
           aria-pressed={phase !== 'closed'}
           onClick={open}
           onKeyDown={onKey}
@@ -209,7 +209,9 @@ export default function Envelope({ onOpened, reduced }) {
               <path d="M0 280 L190 132 Q200 124 210 132 L400 280 Z" fill="#F6EEDF" filter="url(#fold-shadow)" />
               <path d="M2 278 L190 133" stroke="#FFFFFF" strokeOpacity="0.55" strokeWidth="1" />
             </svg>
-            <p className="env-address">To our dearest seniors</p>
+            <p className="env-address">
+              To our dearest <span className="env-address__gdg">GDG</span> seniors
+            </p>
             <p className="env-from">With love, from your juniors</p>
           </motion.div>
 
